@@ -1,0 +1,95 @@
+# Underwater Object Detection Using YOLOv8
+
+## Project Overview
+
+This project implements an AI-based underwater object detection system using YOLOv8 (You Only Look Once).
+
+The system detects and classifies underwater objects from images using deep learning and computer vision techniques.
+
+## Objectives
+
+- Detect underwater objects automatically.
+- Identify multiple object categories.
+- Draw bounding boxes around detected objects.
+- Display class labels and confidence scores.
+- Evaluate detection performance using precision, recall and mAP.
+
+## Technologies Used
+
+- Python
+- YOLOv8
+- Ultralytics
+- OpenCV
+- Matplotlib
+- Google Colab
+
+## Dataset
+
+The project uses the Roboflow Aquarium object detection dataset.
+
+The dataset contains seven classes:
+
+1. Fish
+2. Jellyfish
+3. Penguin
+4. Puffin
+5. Shark
+6. Starfish
+7. Stingray
+
+Dataset source: https://public.roboflow.ai/object-detection/aquarium
+
+License: CC BY 4.0
+
+## Model Architecture
+
+YOLOv8 Nano (YOLOv8n) is used as the pretrained model and fine-tuned on the underwater object detection dataset.
+
+## Methodology
+
+1. Dataset preparation
+2. Image and annotation verification
+3. YOLOv8 model initialization
+4. Model training
+5. Model validation
+6. Object detection on test images
+7. Performance evaluation
+
+## Performance Metrics
+
+The model is evaluated using:
+
+- Precision
+- Recall
+- mAP@50
+- mAP@50-95
+
+Actual experimental results will be added after training.
+
+## Project Outputs
+
+- Trained YOLOv8 model
+- Detected underwater images
+- Bounding box visualizations
+- Model evaluation results
+
+## How to Run
+
+1. Open the project notebook in Google Colab.
+2. Install the required libraries.
+3. Upload and extract the dataset.
+4. Configure the dataset YAML file.
+5. Run the training cells.
+6. Evaluate the trained model.
+7. Test detection on new images.
+
+## Future Improvements
+
+- Real-time underwater object detection using video.
+- Improve detection accuracy with more training data.
+- Deploy the model using Streamlit.
+- Build an underwater monitoring application.
+
+## Acknowledgement
+
+Dataset provided by Roboflow Aquarium Dataset under the Creative Commons Attribution 4.0 license.
